@@ -1,0 +1,44 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: #172e35;
+  background: radial-gradient(ellipse at top left, #ccece3, transparent 65%), #edf2f8;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+#root { min-height: 100dvh; display: grid; place-items: center; padding: 14px }
+main {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 70px #19345216;
+  width: min(100%, 740px);
+  min-width: 0;
+}
+.logo { display: block; width: 48px; padding: 8px; background: #08786d; color: #08786d; border-radius: 16px }
+.login { padding: clamp(24px, 6vw, 42px); max-width: 430px }
+h1 { margin: 20px 0 0; font-size: 30px; letter-spacing: -.03em }
+p { color: #526671; margin: 6px 0 24px }
+label { font-size: 14px; font-weight: 600 }
+input, button { font: inherit; border-radius: 13px; padding: 13px 16px; border: 0 }
+input { width: 100%; min-width: 0; background: #f5f8fa; border: 1px solid #d5e0e6 }
+input:focus { outline: 2px solid #199687 }
+button { color: white; background: #08786d; cursor: pointer; font-weight: 600 }
+button:hover { filter: brightness(.92) }
+button:disabled { opacity: .55; cursor: default }
+.login input { margin-top: 6px }
+.login button { width: 100%; margin-top: 18px }
+[role=alert] { color: #a52e37; font-size: 14px; margin: 12px 0 0 }
+.room { display: flex; flex-direction: column; height: min(800px, 100dvh - 28px); overflow-wrap: anywhere }
+header, .composer { display: flex; align-items: center; gap: 12px; padding: 18px }
+header h1 { margin: 0; font-size: 19px }
+.online { color: #08786d; font-size: 14px }
+.leave { margin-left: auto; background: #ebf3f4; color: #22474e; font-size: 14px; padding: 9px 14px }
+section { flex: 1; background: #f0f5f7; overflow: auto; padding: 18px }
+.empty, .system { text-align: center; font-size: 14px; margin: 16px auto }
+.empty { margin-top: 20% }
+.system { font-style: italic }
+article { width: fit-content; max-width: 83%; padding: 10px 16px; border-radius: 16px 16px 16px 3px; margin: 10px 0; background: white }
+.mine { margin-left: auto; border-radius: 16px 16px 3px; background: #cdf2e6 }
+b { color: #086459; font-size: 14px }
+time { color: #51646d; font-size: 12px; margin-left: 14px }
+.composer button { display: grid; place-items: center; padding: 15px }
